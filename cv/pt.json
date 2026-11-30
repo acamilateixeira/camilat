@@ -90,11 +90,12 @@
   },
   {
    "company": "Construtora Você",
-   "role": "Analista de Sistemas",
+   "role": "Analista de Crédito → Analista de Sistemas",
    "meta": "mar/2018 – dez/2020 · Salesforce CRM · Processos comerciais · Salesforce, Fluig, TOTVS, PVI",
    "bullets": [
     "Conduzi a <b>adoção do Salesforce CRM</b> nas equipes comerciais: levantamento de requisitos com os usuários, apoio à configuração, documentação de processos e treinamento.",
-    "Transformei problemas da operação em requisitos e melhorias de fluxo, e validei dados financeiros de processos de <b>crédito imobiliário</b> (Fluig, TOTVS, PVI)."
+    "Transformei problemas da operação em requisitos e melhorias de fluxo, e validei dados financeiros de processos de <b>crédito imobiliário</b> (Fluig, TOTVS, PVI).",
+    "Como analista de crédito, conduzi o <b>financiamento imobiliário</b> dos clientes: consultas cadastrais (Serasa, SPC, CADIN), análise de renda e FGTS, enquadramento no Minha Casa Minha Vida, simulações e propostas pelo SICAQ."
    ]
   }
  ],
@@ -141,10 +142,11 @@
  ],
  "projects_note": "Outros: Emppo Finance (Node.js, Fastify, SQLite), Sorteador (Angular, sorteio auditável com SHA-256), MeterTrail (Rust, em andamento) e Livit Live Controller (Python e Node.js). Detalhes no portfólio.",
  "education": [
+  "Pós-graduação em Gestão de Produtos Digitais — PUC (2024–2026)",
   "Tecnólogo em Análise e Desenvolvimento de Sistemas — Unibta (2021–2023)",
   "Tecnólogo em Processos Gerenciais — Estácio (2024–2025)",
   "Ciência da Computação — graduação em andamento",
   "Complementar: Engenharia de Software Moderna (UFMG) · Trilha Salesforce Admin / App Builder"
  ],
- "languages": "Português nativo · Inglês intermediário (B1/B2), leitura e escrita mais fortes que conversação · Francês básico"
+ "languages": "Português nativo · Inglês avançado · Francês intermediário"
 }
