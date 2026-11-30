@@ -90,11 +90,12 @@
   },
   {
    "company": "Construtora Você",
-   "role": "Systems Analyst",
+   "role": "Credit Analyst → Systems Analyst",
    "meta": "Mar 2018 – Dec 2020 · Salesforce CRM · Sales processes · Salesforce, Fluig, TOTVS, PVI",
    "bullets": [
     "Led the <b>adoption of Salesforce CRM</b> by the sales teams: gathering requirements with users, supporting configuration, documenting processes, and training staff.",
-    "Turned operational problems into requirements and workflow improvements, and validated financial data in <b>mortgage credit</b> processes (Fluig, TOTVS, PVI)."
+    "Turned operational problems into requirements and workflow improvements, and validated financial data in <b>mortgage credit</b> processes (Fluig, TOTVS, PVI).",
+    "As a credit analyst, handled customers' <b>mortgage financing</b>: credit bureau checks (Serasa, SPC, CADIN), income and FGTS analysis, Minha Casa Minha Vida eligibility, and simulations and proposals through SICAQ."
    ]
   }
  ],
@@ -141,10 +142,11 @@
  ],
  "projects_note": "Also: Emppo Finance (Node.js, Fastify, SQLite), Sorteador (Angular, auditable draw with SHA-256), MeterTrail (Rust, in progress), and Livit Live Controller (Python and Node.js). Details in the portfolio.",
  "education": [
+  "Postgraduate degree in Digital Product Management — PUC (2024–2026)",
   "Technologist degree (Brazilian higher-education degree) in Systems Analysis and Development — Unibta (2021–2023)",
   "Technologist degree in Business Process Management — Estácio (2024–2025)",
   "Computer Science — degree in progress",
   "Additional: Modern Software Engineering (UFMG) · Salesforce Admin / App Builder track"
  ],
- "languages": "Portuguese (native) · English: intermediate (B1/B2), stronger in reading and writing · French (basic)"
+ "languages": "Portuguese (native) · English (advanced) · French (intermediate)"
 }

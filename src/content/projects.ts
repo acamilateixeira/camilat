@@ -99,8 +99,8 @@ export const projects: Project[] = [
       },
     },
     description: {
-      pt: 'Criei uma mesa de controle local para não depender de várias ferramentas pagas de overlay. No meu Mac com 8 GB de RAM, o desafio era manter uma transmissão com identidade própria enquanto LIVE Studio, navegador, player e animações disputavam recursos.',
-      en: 'I built a local control desk to replace several paid overlay tools. On my 8 GB Mac, the challenge was giving the stream its own visual identity while LIVE Studio, the browser, the player, and animations shared limited resources.',
+      pt: 'A host da live é a Livit, uma personagem virtual feita com IA que conduz a transmissão sem mostrar rosto: toca música, puxa jogos e reage a presentes e batalhas. Criei uma mesa de controle local para não depender de várias ferramentas pagas de overlay. No meu Mac com 8 GB de RAM, o desafio era manter uma transmissão com identidade própria enquanto LIVE Studio, navegador, player e animações disputavam recursos.',
+      en: 'The stream is hosted by Livit, an AI-made virtual character who runs the broadcast without showing a face: she plays music, starts games, and reacts to gifts and battles. I built a local control desk to replace several paid overlay tools. On my 8 GB Mac, the challenge was giving the stream its own visual identity while LIVE Studio, the browser, the player, and animations shared limited resources.',
     },
     highlights: {
       pt: [

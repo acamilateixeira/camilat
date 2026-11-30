@@ -86,19 +86,21 @@ export const experiences: Experience[] = [
   },
   {
     company: 'Construtora Você',
-    role: { pt: 'Analista de Sistemas', en: 'Systems Analyst' },
+    role: { pt: 'Analista de Crédito → Analista de Sistemas', en: 'Credit Analyst → Systems Analyst' },
     period: { pt: 'mar/2018 – dez/2020', en: 'Mar 2018 – Dec 2020' },
-    domain: { pt: 'Salesforce CRM · Processos comerciais', en: 'Salesforce CRM · Sales processes' },
+    domain: { pt: 'Crédito imobiliário · Salesforce CRM · Processos comerciais', en: 'Mortgage credit · Salesforce CRM · Sales processes' },
     highlights: {
       pt: [
         'Conduzi a adoção do Salesforce CRM nas equipes comerciais: levantamento de requisitos com os usuários, apoio à configuração, documentação de processos e treinamento.',
         'Transformei problemas da operação em requisitos e melhorias de fluxo, e validei dados financeiros de processos de crédito imobiliário (Fluig, TOTVS, PVI).',
+        'Como analista de crédito, conduzi o financiamento imobiliário dos clientes: consultas cadastrais (Serasa, SPC, CADIN), análise de renda e FGTS, enquadramento no Minha Casa Minha Vida, simulações e propostas pelo SICAQ e acompanhamento até o contrato.',
       ],
       en: [
         'Led the adoption of Salesforce CRM by the sales teams: gathering requirements with users, supporting configuration, documenting processes, and training staff.',
         'Turned operational problems into requirements and workflow improvements, and validated financial data in mortgage credit processes (Fluig, TOTVS, PVI).',
+        'As a credit analyst, handled customers\' mortgage financing: credit bureau checks (Serasa, SPC, CADIN), income and FGTS analysis, eligibility for the Minha Casa Minha Vida housing program, simulations and proposals through SICAQ, and follow-up through contract signing.',
       ],
     },
-    stack: ['Salesforce', 'Fluig', 'TOTVS', 'PVI'],
+    stack: ['Salesforce', 'Fluig', 'TOTVS', 'PVI', 'SICAQ'],
   },
 ]
